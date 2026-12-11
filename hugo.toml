@@ -1,0 +1,9 @@
+﻿baseURL = "https://hesamghoreashy.github.io/"
+title = "HesamTech"
+theme = "blowfish"
+defaultContentLanguage = "en"
+enableRobotsTXT = true
+enableEmoji = true
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]

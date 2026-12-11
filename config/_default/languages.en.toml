@@ -1,0 +1,19 @@
+﻿languageCode = "en"
+languageName = "English"
+weight = 1
+title = "HesamTech"
+
+[params]
+  displayName = "English"
+  isoCode = "en"
+  rtl = false
+  dateFormat = "2 January 2006"
+  description = "Technology, Programming & AI"
+
+[params.author]
+  name = "Hesam Ghoreashy"
+  headline = "Exploring Technology, Programming & Artificial Intelligence"
+  bio = "My personal space for technology, programming, data analysis and AI."
+  links = [
+    { github = "https://github.com/hesamghoreashy" }
+  ]
