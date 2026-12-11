@@ -5,7 +5,6 @@ description: "Learn what NumPy is, why it is important, and how to work with arr
 tags: ["Python", "NumPy", "Data Analysis", "Programming"]
 ---
 
-# Introduction to NumPy: The Foundation of Numerical Computing in Python
 ![numpy_image](/images/numpy_itru/numpy.png)
 ## What is NumPy?
 
